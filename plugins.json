@@ -1,12 +1,12 @@
 {
   "schema": "flare.im.plugin.public-catalog.v1",
-  "catalogVersion": "2026-11-26",
+  "catalogVersion": "2026-11-27",
   "plugins": [
     {
-      "id": "sdk.plugin.call",
-      "version": "0.3.4",
+      "id": "plugin.call",
+      "version": "0.4.0",
       "displayName": "Flare Call Plugin",
-      "category": "flare.call",
+      "category": "plugin.call",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -21,10 +21,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.ai",
-      "version": "0.1.0",
+      "id": "plugin.ai",
+      "version": "0.2.0",
       "displayName": "Flare Local AI Plugin",
-      "category": "ai",
+      "category": "plugin.ai",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -39,10 +39,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.redpacket",
-      "version": "0.10.0",
+      "id": "plugin.redpacket",
+      "version": "0.11.0",
       "displayName": "Flare Red Packet Plugin",
-      "category": "flare.redpacket",
+      "category": "plugin.redpacket",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -57,10 +57,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.poll",
-      "version": "0.3.0",
+      "id": "plugin.poll",
+      "version": "0.4.0",
       "displayName": "Flare Poll Plugin",
-      "category": "flare.poll",
+      "category": "plugin.poll",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -75,10 +75,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.solitaire",
-      "version": "0.2.0",
+      "id": "plugin.solitaire",
+      "version": "0.3.0",
       "displayName": "Flare Solitaire Plugin",
-      "category": "flare.solitaire",
+      "category": "plugin.solitaire",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -93,10 +93,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.task",
-      "version": "0.1.3",
+      "id": "plugin.task",
+      "version": "0.2.0",
       "displayName": "Flare Task Plugin",
-      "category": "flare.task",
+      "category": "plugin.task",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -111,10 +111,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.schedule",
-      "version": "0.1.6",
+      "id": "plugin.schedule",
+      "version": "0.2.0",
       "displayName": "Flare Schedule Plugin",
-      "category": "flare.schedule",
+      "category": "plugin.schedule",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -129,10 +129,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.announcement",
-      "version": "0.2.0",
+      "id": "plugin.announcement",
+      "version": "0.3.0",
       "displayName": "Flare Announcement Plugin",
-      "category": "flare.announcement",
+      "category": "plugin.announcement",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -147,10 +147,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.wallet",
-      "version": "0.6.11",
+      "id": "plugin.wallet",
+      "version": "0.7.0",
       "displayName": "Flare Wallet Plugin",
-      "category": "flare.wallet",
+      "category": "plugin.wallet",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -165,10 +165,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.checkin",
-      "version": "0.2.0",
+      "id": "plugin.checkin",
+      "version": "0.3.0",
       "displayName": "Flare Check-in Plugin",
-      "category": "flare.checkin",
+      "category": "plugin.checkin",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
@@ -183,10 +183,10 @@
       ]
     },
     {
-      "id": "sdk.plugin.mission",
-      "version": "0.3.3",
+      "id": "plugin.mission",
+      "version": "0.4.0",
       "displayName": "Flare Mission Center",
-      "category": "flare.mission",
+      "category": "plugin.mission",
       "distribution": "composition-time",
       "runtimeInstall": "not-supported",
       "platforms": [
