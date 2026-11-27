@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.mission",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "displayName": "Flare Mission Center",
       "category": "plugin.mission",
       "distribution": "composition-time",
