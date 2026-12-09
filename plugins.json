@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.checkin",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "displayName": "Flare Check-in Plugin",
       "category": "plugin.checkin",
       "distribution": "composition-time",
