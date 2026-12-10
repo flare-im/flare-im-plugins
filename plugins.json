@@ -58,7 +58,7 @@
     },
     {
       "id": "plugin.poll",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "displayName": "Flare Poll Plugin",
       "category": "plugin.poll",
       "distribution": "composition-time",
@@ -76,7 +76,7 @@
     },
     {
       "id": "plugin.solitaire",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "displayName": "Flare Solitaire Plugin",
       "category": "plugin.solitaire",
       "distribution": "composition-time",
@@ -112,7 +112,7 @@
     },
     {
       "id": "plugin.schedule",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "displayName": "Flare Schedule Plugin",
       "category": "plugin.schedule",
       "distribution": "composition-time",
@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.checkin",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "displayName": "Flare Check-in Plugin",
       "category": "plugin.checkin",
       "distribution": "composition-time",
