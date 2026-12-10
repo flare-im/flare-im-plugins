@@ -1,6 +1,6 @@
 {
   "schema": "flare.im.plugin.public-catalog.v1",
-  "catalogVersion": "2026-12-09",
+  "catalogVersion": "2026-12-10",
   "plugins": [
     {
       "id": "plugin.call",
@@ -58,7 +58,7 @@
     },
     {
       "id": "plugin.poll",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "displayName": "Flare Poll Plugin",
       "category": "plugin.poll",
       "distribution": "composition-time",
@@ -76,7 +76,7 @@
     },
     {
       "id": "plugin.solitaire",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "displayName": "Flare Solitaire Plugin",
       "category": "plugin.solitaire",
       "distribution": "composition-time",
