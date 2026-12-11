@@ -58,7 +58,7 @@
     },
     {
       "id": "plugin.poll",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "displayName": "Flare Poll Plugin",
       "category": "plugin.poll",
       "distribution": "composition-time",
@@ -76,7 +76,7 @@
     },
     {
       "id": "plugin.solitaire",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "displayName": "Flare Solitaire Plugin",
       "category": "plugin.solitaire",
       "distribution": "composition-time",
@@ -94,7 +94,7 @@
     },
     {
       "id": "plugin.task",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "displayName": "Flare Task Plugin",
       "category": "plugin.task",
       "distribution": "composition-time",
@@ -112,7 +112,7 @@
     },
     {
       "id": "plugin.schedule",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "displayName": "Flare Schedule Plugin",
       "category": "plugin.schedule",
       "distribution": "composition-time",
@@ -130,7 +130,7 @@
     },
     {
       "id": "plugin.announcement",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "displayName": "Flare Announcement Plugin",
       "category": "plugin.announcement",
       "distribution": "composition-time",
@@ -148,7 +148,7 @@
     },
     {
       "id": "plugin.wallet",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "displayName": "Flare Wallet Plugin",
       "category": "plugin.wallet",
       "distribution": "composition-time",
@@ -166,7 +166,7 @@
     },
     {
       "id": "plugin.purse",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "displayName": "Flare Purse",
       "category": "plugin.purse",
       "distribution": "composition-time",
@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.checkin",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "displayName": "Flare Check-in Plugin",
       "category": "plugin.checkin",
       "distribution": "composition-time",
@@ -220,7 +220,7 @@
     },
     {
       "id": "plugin.realname",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "displayName": "Flare Realname",
       "category": "plugin.realname",
       "distribution": "composition-time",
