@@ -166,7 +166,7 @@
     },
     {
       "id": "plugin.purse",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "displayName": "Flare Purse",
       "category": "plugin.purse",
       "distribution": "composition-time",
@@ -202,7 +202,7 @@
     },
     {
       "id": "plugin.mission",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "displayName": "Flare Mission Center",
       "category": "plugin.mission",
       "distribution": "composition-time",
