@@ -40,7 +40,7 @@
     },
     {
       "id": "plugin.redpacket",
-      "version": "0.12.3",
+      "version": "0.12.4",
       "displayName": "Flare Red Packet Plugin",
       "category": "plugin.redpacket",
       "distribution": "composition-time",
@@ -148,7 +148,7 @@
     },
     {
       "id": "plugin.wallet",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "displayName": "Flare Wallet Plugin",
       "category": "plugin.wallet",
       "distribution": "composition-time",
@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.checkin",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "displayName": "Flare Check-in Plugin",
       "category": "plugin.checkin",
       "distribution": "composition-time",
