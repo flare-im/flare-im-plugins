@@ -112,7 +112,7 @@
     },
     {
       "id": "plugin.schedule",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "displayName": "Flare Schedule Plugin",
       "category": "plugin.schedule",
       "distribution": "composition-time",
@@ -202,7 +202,7 @@
     },
     {
       "id": "plugin.mission",
-      "version": "0.6.5",
+      "version": "0.6.6",
       "displayName": "Flare Mission Center",
       "category": "plugin.mission",
       "distribution": "composition-time",
