@@ -1,6 +1,6 @@
 {
   "schema": "flare.im.plugin.public-catalog.v1",
-  "catalogVersion": "2026-12-12",
+  "catalogVersion": "2026-12-13",
   "plugins": [
     {
       "id": "plugin.call",
@@ -58,7 +58,7 @@
     },
     {
       "id": "plugin.poll",
-      "version": "0.5.6",
+      "version": "0.5.7",
       "displayName": "Flare Poll Plugin",
       "category": "plugin.poll",
       "distribution": "composition-time",
@@ -76,7 +76,7 @@
     },
     {
       "id": "plugin.solitaire",
-      "version": "0.4.6",
+      "version": "0.4.7",
       "displayName": "Flare Solitaire Plugin",
       "category": "plugin.solitaire",
       "distribution": "composition-time",
@@ -94,7 +94,7 @@
     },
     {
       "id": "plugin.task",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "displayName": "Flare Task Plugin",
       "category": "plugin.task",
       "distribution": "composition-time",
@@ -112,7 +112,7 @@
     },
     {
       "id": "plugin.schedule",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "displayName": "Flare Schedule Plugin",
       "category": "plugin.schedule",
       "distribution": "composition-time",
@@ -184,7 +184,7 @@
     },
     {
       "id": "plugin.checkin",
-      "version": "0.4.10",
+      "version": "0.4.11",
       "displayName": "Flare Check-in Plugin",
       "category": "plugin.checkin",
       "distribution": "composition-time",
