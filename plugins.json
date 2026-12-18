@@ -1,6 +1,6 @@
 {
   "schema": "flare.im.plugin.public-catalog.v1",
-  "catalogVersion": "2026-12-15",
+  "catalogVersion": "2026-12-18",
   "plugins": [
     {
       "id": "plugin.call",
@@ -94,7 +94,7 @@
     },
     {
       "id": "plugin.task",
-      "version": "0.2.7",
+      "version": "3.0.0",
       "displayName": "Flare Task Plugin",
       "category": "plugin.task",
       "distribution": "composition-time",
@@ -220,7 +220,7 @@
     },
     {
       "id": "plugin.realname",
-      "version": "0.6.3",
+      "version": "3.0.0",
       "displayName": "Flare Realname",
       "category": "plugin.realname",
       "distribution": "composition-time",
